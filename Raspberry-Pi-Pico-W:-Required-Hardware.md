@@ -13,4 +13,4 @@ Required hardware for Gameberry to function
 - Battery (For powering your Pico without cable, needs charger)
 - INA219 (Used for checking battery voltage, current and power (not required even when you have battery))
 
-If you have the required parts go to [Wiring]() page
+If you have all the required parts go to [Wiring](https://github.com/Kitki30/GameBerry/wiki/Raspberry-Pi-Pico-W%3A-Wiring) page
