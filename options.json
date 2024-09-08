@@ -8,7 +8,10 @@
     "exclude": [],
     "order": [
       "Home.md",
-      null
+      "Raspberry-Pi-Pico-W:-Required-Hardware.md",
+      "Raspberry-Pi-Pico-W:-Wiring.md",
+      "Raspberry-Pi-Pico-W:-Installation.md",
+      "Developers:-Download-Lists.md"
     ]
   },
   "separator": ":",
